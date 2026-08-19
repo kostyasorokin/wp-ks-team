@@ -66,15 +66,15 @@ function ksTeamHalt( callable $problem ): void {
  * job — it prints its complaint and a 500 header before it throws, so catching the
  * throw leaves both behind — and is switched off in composer.json.
  */
-$required = get_file_data( __FILE__, [ 'php' => 'Requires PHP' ] )['php'];
+$ksTeamRequiredPhp = get_file_data( __FILE__, [ 'php' => 'Requires PHP' ] )['php'];
 
-if ( '' !== $required && version_compare( phpversion(), $required, '<' ) ) {
+if ( '' !== $ksTeamRequiredPhp && version_compare( phpversion(), $ksTeamRequiredPhp, '<' ) ) {
     ksTeamHalt(
-        static function () use ( $required ) {
+        static function () use ( $ksTeamRequiredPhp ) {
             return sprintf(
                 /* translators: 1: the PHP version the plugin needs, 2: the PHP version the server runs. */
                 __( 'needs PHP %1$s or newer and has not loaded. This server runs PHP %2$s.', 'ks-team' ),
-                $required,
+                $ksTeamRequiredPhp,
                 phpversion()
             );
         }
