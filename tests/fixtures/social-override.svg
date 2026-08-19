@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    The second sprite: what a site adds through the ksTeamSocialSprites filter.
+
+    It redraws `threads` — a different box and a different path, so an assertion
+    can tell which of the two files answered — and adds one id the first file
+    never had.
+
+    @author  Konstantin Sorokin
+    @link    https://konstantinsorokin.com
+    @package ks-team
+-->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+
+    <symbol id="threads" viewBox="0 0 32 32">
+        <title>Threads, redrawn</title>
+        <g fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h24v24H4z"/>
+        </g>
+    </symbol>
+
+    <symbol id="tiktok" viewBox="0 0 24 24">
+        <title>TikTok</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 3v18"/>
+        </g>
+    </symbol>
+
+</svg>

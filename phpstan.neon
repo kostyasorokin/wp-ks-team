@@ -1,0 +1,19 @@
+includes:
+    - tools/vendor/szepeviktor/phpstan-wordpress/extension.neon
+
+parameters:
+    level: 8
+
+    phpVersion:
+        min: 80500
+        max: 80599
+
+    paths:
+        - ks-team.php
+        - src
+        - templates
+
+    # WordPress constants the plugin defines for itself, and the two a site may
+    # override in wp-config.php before the first member exists.
+    bootstrapFiles:
+        - tools/phpstan-bootstrap.php

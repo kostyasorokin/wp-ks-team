@@ -1,0 +1,29 @@
+<?php
+/**
+ * Attribute: Hook. Declares a WordPress hook on the method that answers it.
+ *
+ * @author  Konstantin Sorokin
+ * @link    https://konstantinsorokin.com
+ * @package ks-team
+ */
+
+declare( strict_types=1 );
+
+namespace KonstantinSorokin\Team\Attribute;
+
+defined( 'ABSPATH' ) || exit;
+
+#[\Attribute( \Attribute::TARGET_METHOD | \Attribute::IS_REPEATABLE )]
+final class Hook {
+
+    /**
+     * @param string $name Action or filter — they share one registry.
+     * @param int    $args Arguments the callback accepts.
+     */
+    public function __construct(
+        public readonly string $name,
+        public readonly int $priority = 10,
+        public readonly int $args = 1,
+    ) {
+    }
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    The networks a member can be reached on, as a sprite.
+
+    Marks, not logotypes: every one is redrawn from primitives so the set holds
+    together at 20px and takes the colour of whatever it is dropped into. A site
+    adding a network with the ksTeamSocialNetworks filter names an icon from
+    here, or ships a sprite of its own through ksTeamSocialSprites — a symbol
+    repeating an id below replaces the drawing rather than adding to it.
+
+    House rules for a symbol, so the set stays one drawing rather than a bag of
+    styles: a 24x24 box with nothing outside 2..22, currentColor strokes on a
+    <g> so the wrapper the plugin builds cannot lose them, and a <title>.
+
+    @author  Konstantin Sorokin
+    @link    https://konstantinsorokin.com
+    @package ks-team
+-->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+
+    <symbol id="telegram" viewBox="0 0 24 24">
+        <title>Telegram</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21.4 3.6 2.9 11.2 9 13.5 11 19.7 13 16.3 17.6 19.7Z"/>
+            <path d="M9 13.5 21.4 3.6 13 16.3"/>
+        </g>
+    </symbol>
+
+    <symbol id="instagram" viewBox="0 0 24 24">
+        <title>Instagram</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="16.8" cy="7.2" r="1.1"/>
+        </g>
+    </symbol>
+
+    <symbol id="x" viewBox="0 0 24 24">
+        <title>X</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.6 4.6 19.4 19.4"/>
+            <path d="M19.4 4.6 4.6 19.4"/>
+        </g>
+    </symbol>
+
+    <symbol id="facebook" viewBox="0 0 24 24">
+        <title>Facebook</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16.4 3h-2.6a4.6 4.6 0 0 0-4.6 4.6v2.9H6.5v3.8h2.7V21h3.9v-6.7H16v-3.8h-2.9V7.9a1 1 0 0 1 1-1h2.3z"/>
+        </g>
+    </symbol>
+
+    <symbol id="linkedin" viewBox="0 0 24 24">
+        <title>LinkedIn</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="4.6" cy="4.6" r="1.9"/>
+            <path d="M2.7 9.4h3.8V21H2.7z"/>
+            <path d="M10.2 21V9.4H14v1.7a4 4 0 0 1 3.5-1.9c2.4 0 3.8 1.6 3.8 4.4V21h-3.8v-6.1c0-1.4-.6-2.2-1.7-2.2c-1.1 0-1.8.8-1.8 2.2V21z"/>
+        </g>
+    </symbol>
+
+    <symbol id="youtube" viewBox="0 0 24 24">
+        <title>YouTube</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="5" width="19" height="14" rx="4"/>
+            <path d="M10.3 8.9 15.9 12 10.3 15.1Z"/>
+        </g>
+    </symbol>
+
+    <symbol id="website" viewBox="0 0 24 24">
+        <title>Website</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18"/>
+            <path d="M12 3a13.6 13.6 0 0 1 0 18 13.6 13.6 0 0 1 0-18z"/>
+        </g>
+    </symbol>
+
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    A sprite written for the parser rather than for a page.
+
+    Three symbols, each carrying one thing the parser has to answer for: a
+    <title> that must stay out of the body, a symbol with no viewBox so the
+    class constant answers for it, and an id that social-override.svg declares
+    again.
+
+    The drawings are deliberately trivial. What is asserted about them is that
+    they arrive intact, not what they look like.
+
+    @author  Konstantin Sorokin
+    @link    https://konstantinsorokin.com
+    @package ks-team
+-->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+
+    <symbol id="mastodon" viewBox="0 0 24 24">
+        <title>Mastodon</title>
+        <!-- A note to whoever edits the sprite, and no business in the page. -->
+        <g fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="8" r="3"/>
+        </g>
+    </symbol>
+
+    <symbol id="signal-two">
+        <g fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="4" y="4" width="16" height="16"/>
+        </g>
+    </symbol>
+
+    <symbol id="threads" viewBox="0 0 24 24">
+        <title>Threads</title>
+        <g fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 6h12v12H6z"/>
+        </g>
+    </symbol>
+
+</svg>

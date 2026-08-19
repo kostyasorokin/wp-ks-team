@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    A sprite someone saved half-edited: the <title> is never closed, so the
+    document does not parse. A site meets this the day it edits its own sprite,
+    and what it must not meet with it is a white screen.
+
+    @author  Konstantin Sorokin
+    @link    https://konstantinsorokin.com
+    @package ks-team
+-->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+
+    <symbol id="half" viewBox="0 0 24 24">
+        <title>Half a drawing
+        <g fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M4 4h16"/>
+        </g>
+    </symbol>
+
+</svg>

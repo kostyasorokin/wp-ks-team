@@ -1,0 +1,747 @@
+# Ukrainian translation for the KS Team plugin.
+# Copyright (C) 2026 Konstantin Sorokin
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: KS Team 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ks-team\n"
+"POT-Creation-Date: 2026-08-19T15:15:48+00:00\n"
+"PO-Revision-Date: 2026-08-19 12:00+0000\n"
+"Last-Translator: Konstantin Sorokin <mailbox@konstantinsorokin.com>\n"
+"Language-Team: Ukrainian <uk@li.org>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: hand-translated\n"
+"X-Domain: ks-team\n"
+
+#. Plugin Name of the plugin
+#: ks-team.php ks-team.php:53
+msgid "KS Team"
+msgstr "KS Team"
+
+#. Plugin URI of the plugin
+#: ks-team.php
+msgid "https://github.com/kostyasorokin/wp-ks-team"
+msgstr "https://github.com/kostyasorokin/wp-ks-team"
+
+#. Description of the plugin
+#: ks-team.php
+msgid ""
+"The people behind the site as a content type. Registers the team member post "
+"type and a hierarchical department to file members under, and adds what a "
+"member card needs — a job title, a short bio, contacts and profile links, "
+"plus drag ordering, a list shortcode and block, and Person JSON-LD."
+msgstr ""
+"Люди, які стоять за сайтом, як тип вмісту. Реєструє тип запису "
+"«співробітник» та ієрархічний відділ, до якого їх підшивають, і додає все, "
+"що потрібно картці людини, — посаду, короткий опис, контакти та посилання на "
+"профілі, а також упорядкування перетягуванням, шорткод і блок списку та "
+"Person JSON-LD."
+
+#. Author of the plugin
+#: ks-team.php
+msgid "Konstantin Sorokin"
+msgstr "Костянтин Сорокін"
+
+#. Author URI of the plugin
+#: ks-team.php
+msgid "https://konstantinsorokin.com"
+msgstr "https://konstantinsorokin.com"
+
+#: ks-team.php:70
+msgid ""
+"could not load its classes. Run \"composer install\" in the plugin "
+"directory, or reinstall the plugin."
+msgstr ""
+"не зміг завантажити свої класи. Виконайте «composer install» у каталозі "
+"плагіна або перевстановіть плагін."
+
+#: src/Admin/PostOrder.php:374
+msgid "The new order could not be saved. The list will be reloaded."
+msgstr "Не вдалося зберегти новий порядок. Список буде перезавантажено."
+
+#: src/Admin/TermOrder.php:335
+msgid "The new order could not be saved. Reload the page and try again."
+msgstr ""
+"Не вдалося зберегти новий порядок. Перезавантажте сторінку та спробуйте ще "
+"раз."
+
+#: src/Meta/MetaKey.php:66
+msgid "Job title"
+msgstr "Посада"
+
+#: src/Meta/MetaKey.php:67 templates/single-member.php:122
+msgid "Phone"
+msgstr "Телефон"
+
+#: src/Meta/MetaKey.php:68 templates/single-member.php:131
+msgid "E-mail"
+msgstr "Ел. пошта"
+
+#: src/Meta/MetaKey.php:69 src/Settings/FieldGroup.php:45
+msgid "Details"
+msgstr "Реквізити"
+
+#: src/Meta/MetaKey.php:70 src/Settings/FieldGroup.php:46
+msgid "File"
+msgstr "Файл"
+
+#: src/Meta/MetaKey.php:71
+msgid "Short bio"
+msgstr "Короткий опис"
+
+#: src/Meta/MetaKey.php:72
+msgid "Link the name to a personal page"
+msgstr "Робити ім’я посиланням на особисту сторінку"
+
+#: src/Meta/MetaKey.php:73
+msgid "Position"
+msgstr "Позиція"
+
+#: src/Meta/Social.php:63
+msgid "Website"
+msgstr "Сайт"
+
+#: src/Metabox/DetailsMetabox.php:73
+msgid ""
+"Facts worth listing on the member page: what the line is called on the left, "
+"what it says on the right. Both are plain text."
+msgstr ""
+"Факти, які варто показати на сторінці людини: ліворуч — назва рядка, "
+"праворуч — його зміст. Обидва поля — звичайний текст."
+
+#: src/Metabox/DetailsMetabox.php:88
+msgid "+ Add detail"
+msgstr "+ Додати рядок"
+
+#: src/Metabox/DetailsMetabox.php:159
+msgid "Label"
+msgstr "Назва"
+
+#: src/Metabox/DetailsMetabox.php:167
+msgid "Value"
+msgstr "Значення"
+
+#: src/Metabox/DetailsMetabox.php:175
+msgid "Move up"
+msgstr "Перемістити вгору"
+
+#: src/Metabox/DetailsMetabox.php:178
+msgid "Move down"
+msgstr "Перемістити вниз"
+
+#: src/Metabox/DetailsMetabox.php:181 src/Metabox/MemberMetabox.php:224
+msgid "Remove"
+msgstr "Видалити"
+
+#: src/Metabox/DetailsMetabox.php:191
+msgid "Licence number"
+msgstr "Номер свідоцтва"
+
+#: src/Metabox/DetailsMetabox.php:192
+msgid "Languages"
+msgstr "Мови"
+
+#: src/Metabox/DetailsMetabox.php:193
+msgid "Years of practice"
+msgstr "Років практики"
+
+#: src/Metabox/DetailsMetabox.php:194
+msgid "Education"
+msgstr "Освіта"
+
+#: src/Metabox/MemberMetabox.php:47
+msgid "Member details"
+msgstr "Дані співробітника"
+
+#: src/Metabox/MemberMetabox.php:97
+msgid "Use this file"
+msgstr "Використати цей файл"
+
+#: src/Metabox/MemberMetabox.php:98 src/Metabox/MemberMetabox.php:216
+msgid "No file chosen"
+msgstr "Файл не вибрано"
+
+#: src/Metabox/MemberMetabox.php:108
+msgid "Attorney"
+msgstr "Адвокат"
+
+#: src/Metabox/MemberMetabox.php:222
+msgid "Select file"
+msgstr "Вибрати файл"
+
+#: src/Metabox/MemberMetabox.php:228
+msgid ""
+"One file to offer on the member page — a CV, a vCard. It comes from the "
+"media library, and anything uploaded there is public."
+msgstr ""
+"Один файл для сторінки людини — резюме, візитівка vCard. Береться з "
+"медіатеки, а все завантажене туди доступне публічно."
+
+#: src/Metabox/MemberMetabox.php:263
+msgid ""
+"The line a card shows under the name. The editor below is the full "
+"biography, and appears on the member page."
+msgstr ""
+"Рядок, який картка показує під іменем. Редактор нижче — це повна біографія, "
+"вона з’являється на сторінці людини."
+
+#: src/Metabox/MemberMetabox.php:275
+msgid ""
+"Off, the name is printed as plain text wherever this member is listed. The "
+"page itself is left alone — it stays at its address."
+msgstr ""
+"Якщо вимкнено, ім’я виводиться звичайним текстом усюди, де показано цього "
+"співробітника. Саму сторінку це не чіпає — вона лишається за своєю адресою."
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/PostType.php:78 src/Taxonomy.php:67
+#, php-format
+msgid "All %s"
+msgstr "Усі %s"
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:83
+#, php-format
+msgid "Add %s"
+msgstr "Додати: %s"
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/PostType.php:88 src/Taxonomy.php:72
+#, php-format
+msgid "Add new %s"
+msgstr "Додати: %s"
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/PostType.php:93 src/Taxonomy.php:77
+#, php-format
+msgid "Edit %s"
+msgstr "Редагувати: %s"
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:98
+#, php-format
+msgid "New %s"
+msgstr "Створити: %s"
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/PostType.php:103 src/Taxonomy.php:82
+#, php-format
+msgid "View %s"
+msgstr "Переглянути: %s"
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/PostType.php:108 src/Taxonomy.php:107
+#, php-format
+msgid "Search %s"
+msgstr "Шукати %s"
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/PostType.php:113 src/Taxonomy.php:112
+#, php-format
+msgid "No %s found"
+msgstr "%s не знайдено"
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#: src/PostType.php:118
+#, php-format
+msgid "No %s found in Trash"
+msgstr "%s не знайдено в кошику"
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:123
+#, php-format
+msgid "%s archives"
+msgstr "Архів: %s"
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:128
+#, php-format
+msgid "%s attributes"
+msgstr "Атрибути: %s"
+
+#: src/Settings/FieldGroup.php:43
+msgid "Contacts"
+msgstr "Контакти"
+
+#: src/Settings/FieldGroup.php:44
+msgid "Profiles"
+msgstr "Профілі"
+
+#: src/Settings/FieldGroup.php:47 src/Taxonomy/Specialization.php:31
+#: src/Taxonomy/Specialization.php:60 src/Taxonomy/Specialization.php:62
+msgid "Specializations"
+msgstr "Спеціалізації"
+
+#: src/Settings/Settings.php:92
+msgid "Team member"
+msgstr "Співробітник"
+
+#: src/Settings/Settings.php:96
+msgid "Team"
+msgstr "Співробітники"
+
+#: src/Settings/Settings.php:100 blocks/team/editor.js:134
+msgid "Department"
+msgstr "Відділ"
+
+#: src/Settings/Settings.php:104 blocks/team/editor.js:120
+msgid "Departments"
+msgstr "Відділи"
+
+#: src/Settings/SettingsScreen.php:42
+msgid "Personal pages"
+msgstr "Особисті сторінки"
+
+#: src/Settings/SettingsScreen.php:49
+msgid "Member slug"
+msgstr "Слаг співробітника"
+
+#: src/Settings/SettingsScreen.php:50
+msgid ""
+"The address of one member: /team-members/jane-doe/. Lower case letters, "
+"numbers, hyphens and underscores; a slash is allowed for a nested path."
+msgstr ""
+"Адреса однієї людини: /team-members/jane-doe/. Малі латинські літери, цифри, "
+"дефіси та підкреслення; для вкладеного шляху дозволена скісна риска."
+
+#: src/Settings/SettingsScreen.php:54
+msgid "Archive slug"
+msgstr "Слаг архіву"
+
+#: src/Settings/SettingsScreen.php:55
+msgid ""
+"The page listing everyone: /team-members/. May be the same string as the "
+"member slug — WordPress then lists at /team-members/ and opens one member "
+"at /team-members/jane-doe/."
+msgstr ""
+"Сторінка зі списком усіх: /team-members/. Може збігатися зі слагом "
+"співробітника — тоді WordPress показує список за адресою /team-members/, а "
+"окрему людину відкриває за /team-members/jane-doe/."
+
+#: src/Settings/SettingsScreen.php:59
+msgid "Department slug"
+msgstr "Слаг відділу"
+
+#: src/Settings/SettingsScreen.php:60
+msgid "The address of one department archive: /team-department/litigation/."
+msgstr "Адреса архіву одного відділу: /team-department/litigation/."
+
+#: src/Settings/SettingsScreen.php:64
+msgid "Specialization slug"
+msgstr "Слаг спеціалізації"
+
+#: src/Settings/SettingsScreen.php:65
+msgid "The address of one specialization archive: /specialization/family-law/."
+msgstr "Адреса архіву однієї спеціалізації: /specialization/family-law/."
+
+#: src/Settings/SettingsScreen.php:69
+msgid "Singular name"
+msgstr "Назва в однині"
+
+#: src/Settings/SettingsScreen.php:70
+msgid "What one of them is called: Team member, Attorney, Doctor."
+msgstr "Як називається один із них: Співробітник, Адвокат, Лікар."
+
+#: src/Settings/SettingsScreen.php:75
+msgid "Plural name"
+msgstr "Назва в множині"
+
+#: src/Settings/SettingsScreen.php:76
+msgid "What several are called. This is the admin menu label."
+msgstr "Як називається кілька. Це напис у меню консолі."
+
+#: src/Settings/SettingsScreen.php:81
+msgid "Department singular name"
+msgstr "Назва відділу в однині"
+
+#: src/Settings/SettingsScreen.php:82
+msgid "What one grouping is called: Department, Practice, Office."
+msgstr "Як називається одне групування: Відділ, Практика, Офіс."
+
+#: src/Settings/SettingsScreen.php:87
+msgid "Department plural name"
+msgstr "Назва відділів у множині"
+
+#: src/Settings/SettingsScreen.php:88
+msgid ""
+"What several groupings are called. This is the departments submenu label."
+msgstr "Як називається кілька групувань. Це напис підпункту меню для відділів."
+
+#: src/Settings/SettingsScreen.php:93
+msgid "Archive title"
+msgstr "Заголовок архіву"
+
+#: src/Settings/SettingsScreen.php:94
+msgid "The heading over the list of everyone. Empty uses the plural name."
+msgstr "Заголовок над списком усіх. Порожнє поле — береться назва в множині."
+
+#: src/Settings/SettingsScreen.php:99
+msgid "Archive subtitle"
+msgstr "Підзаголовок архіву"
+
+#: src/Settings/SettingsScreen.php:100
+msgid "One line under that heading. Empty prints nothing."
+msgstr "Один рядок під цим заголовком. Порожнє поле — не виводиться нічого."
+
+#: src/Settings/SettingsScreen.php:105
+msgid "Per page"
+msgstr "На сторінці"
+
+#: src/Settings/SettingsScreen.php:106
+msgid "How many members a listing shows before it paginates."
+msgstr "Скільки людей показує список, перш ніж розбити їх на сторінки."
+
+#: src/Settings/SettingsScreen.php:111
+msgid "Order by drag position"
+msgstr "Порядок за перетягуванням"
+
+#: src/Settings/SettingsScreen.php:112
+msgid ""
+"On, listings follow the order members are dragged into in the admin. Off, "
+"newest first."
+msgstr ""
+"Увімкнено — списки йдуть у тому порядку, у який співробітників перетягнули в "
+"консолі. Вимкнено — спочатку найновіші."
+
+#: src/Settings/SettingsScreen.php:117
+msgid "Menu icon"
+msgstr "Іконка меню"
+
+#: src/Settings/SettingsScreen.php:118
+msgid ""
+"A dashicons class, such as dashicons-groups. The admin menu picks it up on "
+"the next page load."
+msgstr ""
+"Клас Dashicons, наприклад dashicons-groups. Меню консолі підхопить його з "
+"наступним завантаженням сторінки."
+
+#: src/Settings/SettingsScreen.php:128
+msgid "Team settings"
+msgstr "Налаштування команди"
+
+#: src/Settings/SettingsScreen.php:129
+msgid "Settings"
+msgstr "Налаштування"
+
+#: src/Settings/SettingsScreen.php:138
+msgid "Addresses"
+msgstr "Адреси"
+
+#: src/Settings/SettingsScreen.php:139
+msgid "Naming"
+msgstr "Назви"
+
+#: src/Settings/SettingsScreen.php:140
+msgid "Fields"
+msgstr "Поля"
+
+#: src/Settings/SettingsScreen.php:141
+msgid "Archive"
+msgstr "Архів"
+
+#: src/Settings/SettingsScreen.php:142
+msgid "Admin"
+msgstr "Консоль"
+
+#: src/Settings/SettingsScreen.php:206 src/Settings/SettingsScreen.php:254
+msgid "Fields shown"
+msgstr "Показані поля"
+
+#: src/Settings/SettingsScreen.php:307
+msgid ""
+"A slug has to be lower case letters, numbers, hyphens, underscores or a "
+"slash, and at most 200 characters. The previous value was kept."
+msgstr ""
+"Слаг має складатися з малих латинських літер, цифр, дефісів, підкреслень або "
+"скісної риски й містити щонайбільше 200 символів. Збережено попереднє "
+"значення."
+
+#. translators: %s: the label of the setting already using that address, e.g. "Department slug".
+#: src/Settings/SettingsScreen.php:321
+#, php-format
+msgid ""
+"That address is already in use by \"%s\". Member pages and a term archive "
+"cannot share one: whichever is registered first claims it, and everything "
+"behind the other 404s. The previous value was kept."
+msgstr ""
+"Ця адреса вже зайнята полем «%s». Сторінки співробітників і архів терма не "
+"можуть її ділити: її отримає той, кого зареєстровано першим, а все за іншим "
+"відповідатиме 404. Попереднє значення збережено."
+
+#: src/Settings/SettingsScreen.php:374
+msgid ""
+"Changing any of these changes public URLs. Addresses already indexed or "
+"linked from elsewhere will 404 until you redirect them."
+msgstr ""
+"Зміна будь-якого з цих полів змінює публічні адреси. Ті, що вже потрапили в "
+"індекс або на які посилаються ззовні, віддаватимуть 404, доки ви не "
+"налаштуєте перенаправлення."
+
+#: src/Settings/SettingsScreen.php:381
+msgid ""
+"Which groups of fields a member is edited with. Unticking one hides its "
+"inputs and nothing else: whatever is already stored stays stored, keeps "
+"appearing on the site, and comes back on the screen the moment the group is "
+"ticked again."
+msgstr ""
+"Якими групами полів редагується людина. Знята галочка лише ховає поля групи "
+"й більше нічого: збережене лишається збереженим, далі виводиться на сайті й "
+"повертається на екран, щойно групу ввімкнуть знову."
+
+#: src/Settings/SettingsScreen.php:388
+msgid ""
+"Left empty, these use the wording the plugin ships in the language the site "
+"runs in. Filled in, they rename the content type and its departments: the "
+"admin menus, the labels and buttons WordPress draws around them, and the "
+"heading over the archive. The boxes this plugin adds to the editing screen, "
+"and the wording inside the templates it ships, keep the language of the site."
+msgstr ""
+"Порожні — використовуються слова, з якими постачається плагін, мовою, якою "
+"працює сайт. Заповнені — вони перейменовують тип вмісту та його відділи: "
+"меню консолі, підписи й кнопки, які WordPress малює навколо них, і заголовок "
+"над архівом. Блоки, які цей плагін додає на екран редагування, і слова в "
+"шаблонах, які він постачає, лишаються мовою сайту."
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:87
+#, php-format
+msgid "Update %s"
+msgstr "Оновити: %s"
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:92
+#, php-format
+msgid "New %s name"
+msgstr "Назва: %s"
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:97
+#, php-format
+msgid "Parent %s"
+msgstr "%s вищого рівня"
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:102
+#, php-format
+msgid "Parent %s:"
+msgstr "%s вищого рівня:"
+
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/Taxonomy.php:117
+#, php-format
+msgid "No %s"
+msgstr "%s відсутні"
+
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/Taxonomy.php:122
+#, php-format
+msgid "&larr; Go to %s"
+msgstr "&larr; Перейти до списку: %s"
+
+#: src/Taxonomy/Specialization.php:61
+msgid "Specialization"
+msgstr "Спеціалізація"
+
+#: src/Taxonomy/Specialization.php:63
+msgid "All specializations"
+msgstr "Усі спеціалізації"
+
+#: src/Taxonomy/Specialization.php:64
+msgid "Add new specialization"
+msgstr "Додати спеціалізацію"
+
+#: src/Taxonomy/Specialization.php:65
+msgid "Edit specialization"
+msgstr "Редагувати спеціалізацію"
+
+#: src/Taxonomy/Specialization.php:66
+msgid "View specialization"
+msgstr "Переглянути спеціалізацію"
+
+#: src/Taxonomy/Specialization.php:67
+msgid "Update specialization"
+msgstr "Оновити спеціалізацію"
+
+#: src/Taxonomy/Specialization.php:68
+msgid "New specialization name"
+msgstr "Назва нової спеціалізації"
+
+#: src/Taxonomy/Specialization.php:69
+msgid "Search specializations"
+msgstr "Шукати спеціалізації"
+
+#: src/Taxonomy/Specialization.php:70
+msgid "Most used specializations"
+msgstr "Найуживаніші спеціалізації"
+
+#: src/Taxonomy/Specialization.php:71
+msgid "Separate specializations with commas"
+msgstr "Відокремлюйте спеціалізації комами"
+
+#: src/Taxonomy/Specialization.php:72
+msgid "Add or remove specializations"
+msgstr "Додати або вилучити спеціалізації"
+
+#: src/Taxonomy/Specialization.php:73
+msgid "Choose from the most used specializations"
+msgstr "Вибрати з найуживаніших спеціалізацій"
+
+#: src/Taxonomy/Specialization.php:74
+msgid "No specializations found"
+msgstr "Спеціалізацій не знайдено"
+
+#: src/Taxonomy/Specialization.php:75
+msgid "No specializations"
+msgstr "Спеціалізацій немає"
+
+#: src/Taxonomy/Specialization.php:76
+msgid "Specializations list"
+msgstr "Список спеціалізацій"
+
+#: src/Taxonomy/Specialization.php:77
+msgid "Specializations list navigation"
+msgstr "Навігація списком спеціалізацій"
+
+#: src/Taxonomy/Specialization.php:78
+msgid "&larr; Go to specializations"
+msgstr "&larr; Перейти до спеціалізацій"
+
+#: templates/archive-member.php:47 templates/taxonomy-department.php:45
+msgid "Previous"
+msgstr "Попередня"
+
+#: templates/archive-member.php:48 templates/taxonomy-department.php:46
+msgid "Next"
+msgstr "Наступна"
+
+#: templates/archive-member.php:55
+msgid "No team members yet."
+msgstr "Співробітників поки немає."
+
+#. translators: %s: number of team members in a department.
+#: templates/parts/department-card.php:49
+#, php-format
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] "%s співробітник"
+msgstr[1] "%s співробітники"
+msgstr[2] "%s співробітників"
+
+#: templates/single-member.php:112
+msgid "Download"
+msgstr "Завантажити"
+
+#: templates/taxonomy-department.php:53
+msgid "No members in this department yet."
+msgstr "У цьому відділі поки немає людей."
+
+#: blocks/team/editor.js:85
+msgid "All departments"
+msgstr "Усі відділи"
+
+#: blocks/team/editor.js:116
+msgid "Show"
+msgstr "Показувати"
+
+#: blocks/team/editor.js:119
+msgid "Team members"
+msgstr "Співробітники"
+
+#: blocks/team/editor.js:147
+msgid "How many"
+msgstr "Скільки"
+
+#: blocks/team/editor.js:148
+msgid "Zero shows all of them."
+msgstr "Нуль показує всіх."
+
+#: blocks/team/editor.js:158
+msgid "Columns"
+msgstr "Колонки"
+
+#: blocks/team/editor.js:171
+msgid "List"
+msgstr "Список"
+
+#: blocks/team/block.json
+msgctxt "block title"
+msgid "Team"
+msgstr "Команда"
+
+#: blocks/team/block.json
+msgctxt "block description"
+msgid ""
+"A grid of team members, or of the departments they are filed under. Rendered "
+"when the page is served, so it always shows who is published now."
+msgstr ""
+"Сітка співробітників або відділів, за якими вони підшиті. Формується під час "
+"видачі сторінки, тож завжди показує тих, кого опубліковано зараз."
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "team"
+msgstr "команда"
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "people"
+msgstr "люди"
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "staff"
+msgstr "персонал"
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "members"
+msgstr "співробітники"
+
+#: src/Settings/SettingsScreen.php:43
+msgid ""
+"On, every member has a page of their own at the address below. Off, those "
+"pages stop existing: the addresses no longer resolve, the archive is gone, "
+"and the REST route stops answering — which also puts editing back on the "
+"classic screen. Everything else stays: the admin screens, the boxes, and the "
+"department and specialization archives, which keep listing members either "
+"way. This decides only whether the pages exist. Whether a name is printed as "
+"a link to one is a second, per-member decision, taken by a box on the "
+"editing screen that starts unticked — so with this on and no box ticked, "
+"every member has a public, indexable page that nothing on the site links to."
+msgstr ""
+"Увімкнено — кожен співробітник має власну сторінку за адресою нижче. "
+"Вимкнено — цих сторінок більше немає: адреси не відкриваються, архів зникає, "
+"а маршрут REST перестає відповідати, через що редагування повертається на "
+"класичний екран. Решта лишається: екрани адміністрування, блоки полів, а "
+"також архіви відділів і спеціалізацій, які перелічують співробітників у будь-"
+"якому разі. Це вирішує лише те, чи існують сторінки. Чи буде ім’я виведене "
+"як посилання на неї — окреме рішення щодо кожного співробітника, яке "
+"приймається прапорцем на екрані редагування, і він початково не позначений: "
+"тож коли це ввімкнено, а жодного прапорця не позначено, кожен співробітник "
+"має публічну, придатну до індексації сторінку, на яку на сайті ніщо не "
+"посилається."
+
+#: src/Metabox/MemberMetabox.php:220
+msgid ""
+"A file is set that you may not open. Saving keeps it as it is; Remove clears "
+"it."
+msgstr ""
+"Файл встановлено, але відкрити його ви не можете. Збереження лишає його як "
+"є; «Видалити» очищає поле."
+
+#: ks-team.php:76
+msgid "needs PHP %1$s or newer and has not loaded. This server runs PHP %2$s."
+msgstr ""
+"потребує PHP %1$s або новішої версії, тому не завантажився. На цьому сервері "
+"працює PHP %2$s."

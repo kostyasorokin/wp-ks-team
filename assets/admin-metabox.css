@@ -1,0 +1,105 @@
+/**
+ * The boxes ks-team adds to a member.
+ *
+ * Deliberately plain: this borrows wp-admin's own spacing and control styling
+ * rather than inventing a look, so it still fits after a WordPress redesign.
+ * One file for both boxes — they are always on the screen together.
+ */
+
+/* Vertical only: the box sits in the narrow column, and a dragged-out textarea
+   overlaps the editor beside it. */
+.ks-team-bio {
+    resize: vertical;
+}
+
+/* A rule and a word between the groups of the side box, which is a long one. */
+.ks-team-group {
+    margin: 18px 0 0;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f1;
+}
+
+.ks-team-file__chosen {
+    margin: 8px 0;
+    color: #646970;
+    overflow-wrap: anywhere;
+}
+
+.ks-team-file__remove {
+    margin-left: 8px;
+    color: #646970;
+    text-decoration: none;
+}
+
+.ks-team-file__remove:hover {
+    color: #b32d2e;
+}
+
+.ks-team-details__rows {
+    margin-bottom: 10px;
+}
+
+.ks-team-details__row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.ks-team-details__row:last-child {
+    border-bottom: 0;
+}
+
+/* The value gets twice the label's width — one is a word, the other a sentence. */
+.ks-team-details__fields {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    flex: 1 1 auto;
+    gap: 12px;
+    min-width: 0;
+}
+
+.ks-team-details__label {
+    display: block;
+}
+
+.ks-team-details__label span {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12px;
+    color: #646970;
+}
+
+/* The tools line up with the inputs, not with the labels above them. */
+.ks-team-details__tools {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 2px;
+    padding-top: 22px;
+}
+
+.ks-team-details__tools .button-link {
+    width: 26px;
+    height: 26px;
+    line-height: 1;
+    text-align: center;
+    color: #646970;
+    text-decoration: none;
+}
+
+.ks-team-details__tools .button-link:hover {
+    color: #135e96;
+}
+
+.ks-team-details__remove:hover {
+    color: #b32d2e;
+}
+
+/* Stacked once the editor drops to one column, where two fields side by side
+   leave neither of them readable. */
+@media screen and (max-width: 850px) {
+    .ks-team-details__fields {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

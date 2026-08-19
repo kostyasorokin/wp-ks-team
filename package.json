@@ -1,0 +1,35 @@
+{
+  "name": "ks-team",
+  "textdomain": "ks-team",
+  "description": "The people behind the site as a content type: the team member post type, a hierarchical department, drag ordering, contacts and profile links, and a list shortcode and block.",
+  "version": "1.0.0",
+  "keywords": [
+    "wordpress",
+    "team",
+    "custom-post-type",
+    "taxonomy"
+  ],
+  "author": {
+    "name": "Konstantin Sorokin",
+    "email": "mailbox@konstantinsorokin.com",
+    "url": "https://konstantinsorokin.com/"
+  },
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "i18n": "npm run i18n:pot && npm run i18n:mo && npm run i18n:json",
+    "i18n:pot": "wp i18n make-pot ./ ./languages/ks-team.pot --domain=ks-team --exclude=assets,vendor,tools,node_modules",
+    "i18n:mo": "npm run i18n:mo:uk && npm run i18n:mo:ru",
+    "i18n:mo:uk": "msgfmt --check --strict -o ./languages/ks-team-uk.mo ./languages/ks-team-uk.po",
+    "i18n:mo:ru": "msgfmt --check --strict -o ./languages/ks-team-ru_RU.mo ./languages/ks-team-ru_RU.po",
+    "i18n:json": "wp i18n make-json ./languages --no-purge"
+  },
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kostyasorokin/wp-ks-team.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kostyasorokin/wp-ks-team/issues"
+  },
+  "homepage": "https://github.com/kostyasorokin/wp-ks-team#readme"
+}

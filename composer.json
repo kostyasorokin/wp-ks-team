@@ -1,0 +1,53 @@
+{
+    "name": "konstantinsorokin/ks-team",
+    "description": "The people behind the site as a content type: the team member post type, a hierarchical department, drag ordering, contacts and profile links, and a list shortcode and block.",
+    "type": "wordpress-plugin",
+    "license": "GPL-3.0-or-later",
+    "homepage": "https://github.com/kostyasorokin/wp-ks-team",
+    "authors": [
+        {
+            "name": "Konstantin Sorokin",
+            "email": "mailbox@konstantinsorokin.com",
+            "homepage": "https://konstantinsorokin.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/kostyasorokin/wp-ks-team/issues"
+    },
+    "require": {
+        "php": ">=8.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "KonstantinSorokin\\Team\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "platform": {
+            "php": "8.5.0"
+        },
+        "platform-check": false
+    },
+    "scripts": {
+        "post-install-cmd": "@dump",
+        "post-update-cmd": "@dump",
+        "dump": "composer dump-autoload --optimize --no-dev",
+        "analyse": "tools/vendor/bin/phpstan analyse",
+        "lint": "tools/vendor/bin/phpcs",
+        "lint:fix": "tools/vendor/bin/phpcbf",
+        "test": "tools/vendor/bin/phpunit",
+        "tools": "composer install --working-dir=tools",
+        "check": [
+            "@lint",
+            "@analyse",
+            "@test"
+        ]
+    },
+    "scripts-descriptions": {
+        "dump": "Rebuild the optimised classmap after adding or moving a class.",
+        "tools": "Install the development tooling into tools/vendor, kept out of the shipped autoloader.",
+        "check": "Everything CI runs: coding standards, static analysis, tests."
+    }
+}

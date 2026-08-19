@@ -1,0 +1,21 @@
+# The repository is the development tree. `wp dist-archive .` builds the
+# distributable and leaves every path below out of it: the tooling in tools/
+# ships a .phar, which the WordPress Plugin Check refuses outright.
+.DS_Store
+.distignore
+.editorconfig
+.git
+.github
+.gitignore
+.idea
+.phpunit.cache
+.phpunit.result.cache
+*.log
+node_modules
+package.json
+package-lock.json
+phpcs.xml.dist
+phpstan.neon
+phpunit.xml.dist
+tests
+tools

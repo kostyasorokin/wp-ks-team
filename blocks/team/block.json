@@ -1,0 +1,36 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "ks-team/team",
+    "version": "1.0.0",
+    "title": "Team",
+    "category": "widgets",
+    "icon": "groups",
+    "description": "A grid of team members, or of the departments they are filed under. Rendered when the page is served, so it always shows who is published now.",
+    "keywords": [ "team", "people", "staff", "members" ],
+    "textdomain": "ks-team",
+    "attributes": {
+        "department": {
+            "type": "string",
+            "default": ""
+        },
+        "limit": {
+            "type": "number",
+            "default": 0
+        },
+        "columns": {
+            "type": "number",
+            "default": 3
+        },
+        "show": {
+            "type": "string",
+            "default": "members"
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": [ "wide", "full" ]
+    },
+    "editorScript": "file:./editor.js",
+    "editorStyle": "file:../../assets/front.css"
+}

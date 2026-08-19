@@ -1,0 +1,649 @@
+# Copyright (C) 2026 Konstantin Sorokin
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: KS Team 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ks-team\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-19T15:15:48+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ks-team\n"
+
+#. Plugin Name of the plugin
+#: ks-team.php
+#: ks-team.php:53
+msgid "KS Team"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ks-team.php
+msgid "https://github.com/kostyasorokin/wp-ks-team"
+msgstr ""
+
+#. Description of the plugin
+#: ks-team.php
+msgid "The people behind the site as a content type. Registers the team member post type and a hierarchical department to file members under, and adds what a member card needs — a job title, a short bio, contacts and profile links, plus drag ordering, a list shortcode and block, and Person JSON-LD."
+msgstr ""
+
+#. Author of the plugin
+#: ks-team.php
+msgid "Konstantin Sorokin"
+msgstr ""
+
+#. Author URI of the plugin
+#: ks-team.php
+msgid "https://konstantinsorokin.com"
+msgstr ""
+
+#: ks-team.php:76
+msgid "needs PHP %1$s or newer and has not loaded. This server runs PHP %2$s."
+msgstr ""
+
+#: ks-team.php:70
+msgid "could not load its classes. Run \"composer install\" in the plugin directory, or reinstall the plugin."
+msgstr ""
+
+#: src/Admin/PostOrder.php:374
+msgid "The new order could not be saved. The list will be reloaded."
+msgstr ""
+
+#: src/Admin/TermOrder.php:335
+msgid "The new order could not be saved. Reload the page and try again."
+msgstr ""
+
+#: src/Meta/MetaKey.php:66
+msgid "Job title"
+msgstr ""
+
+#: src/Meta/MetaKey.php:67
+#: templates/single-member.php:122
+msgid "Phone"
+msgstr ""
+
+#: src/Meta/MetaKey.php:68
+#: templates/single-member.php:131
+msgid "E-mail"
+msgstr ""
+
+#: src/Meta/MetaKey.php:69
+#: src/Settings/FieldGroup.php:45
+msgid "Details"
+msgstr ""
+
+#: src/Meta/MetaKey.php:70
+#: src/Settings/FieldGroup.php:46
+msgid "File"
+msgstr ""
+
+#: src/Meta/MetaKey.php:71
+msgid "Short bio"
+msgstr ""
+
+#: src/Meta/MetaKey.php:72
+msgid "Link the name to a personal page"
+msgstr ""
+
+#: src/Meta/MetaKey.php:73
+msgid "Position"
+msgstr ""
+
+#: src/Meta/Social.php:63
+msgid "Website"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:73
+msgid "Facts worth listing on the member page: what the line is called on the left, what it says on the right. Both are plain text."
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:88
+msgid "+ Add detail"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:159
+msgid "Label"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:167
+msgid "Value"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:175
+msgid "Move up"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:178
+msgid "Move down"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:181
+#: src/Metabox/MemberMetabox.php:224
+msgid "Remove"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:191
+msgid "Licence number"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:192
+msgid "Languages"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:193
+msgid "Years of practice"
+msgstr ""
+
+#: src/Metabox/DetailsMetabox.php:194
+msgid "Education"
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:47
+msgid "Member details"
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:97
+msgid "Use this file"
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:98
+#: src/Metabox/MemberMetabox.php:216
+msgid "No file chosen"
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:108
+msgid "Attorney"
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:222
+msgid "Select file"
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:220
+msgid "A file is set that you may not open. Saving keeps it as it is; Remove clears it."
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:228
+msgid "One file to offer on the member page — a CV, a vCard. It comes from the media library, and anything uploaded there is public."
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:263
+msgid "The line a card shows under the name. The editor below is the full biography, and appears on the member page."
+msgstr ""
+
+#: src/Metabox/MemberMetabox.php:275
+msgid "Off, the name is printed as plain text wherever this member is listed. The page itself is left alone — it stays at its address."
+msgstr ""
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/PostType.php:78
+#: src/Taxonomy.php:67
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:83
+#, php-format
+msgid "Add %s"
+msgstr ""
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/PostType.php:88
+#: src/Taxonomy.php:72
+#, php-format
+msgid "Add new %s"
+msgstr ""
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/PostType.php:93
+#: src/Taxonomy.php:77
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:98
+#, php-format
+msgid "New %s"
+msgstr ""
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/PostType.php:103
+#: src/Taxonomy.php:82
+#, php-format
+msgid "View %s"
+msgstr ""
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/PostType.php:108
+#: src/Taxonomy.php:107
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/PostType.php:113
+#: src/Taxonomy.php:112
+#, php-format
+msgid "No %s found"
+msgstr ""
+
+#. translators: %s: plural name of the entity, e.g. "Team".
+#: src/PostType.php:118
+#, php-format
+msgid "No %s found in Trash"
+msgstr ""
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:123
+#, php-format
+msgid "%s archives"
+msgstr ""
+
+#. translators: %s: singular name of the entity, e.g. "Team member".
+#: src/PostType.php:128
+#, php-format
+msgid "%s attributes"
+msgstr ""
+
+#: src/Settings/FieldGroup.php:43
+msgid "Contacts"
+msgstr ""
+
+#: src/Settings/FieldGroup.php:44
+msgid "Profiles"
+msgstr ""
+
+#: src/Settings/FieldGroup.php:47
+#: src/Taxonomy/Specialization.php:31
+#: src/Taxonomy/Specialization.php:60
+#: src/Taxonomy/Specialization.php:62
+msgid "Specializations"
+msgstr ""
+
+#: src/Settings/Settings.php:92
+msgid "Team member"
+msgstr ""
+
+#: src/Settings/Settings.php:96
+msgid "Team"
+msgstr ""
+
+#: src/Settings/Settings.php:100
+#: blocks/team/editor.js:134
+msgid "Department"
+msgstr ""
+
+#: src/Settings/Settings.php:104
+#: blocks/team/editor.js:120
+msgid "Departments"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:42
+msgid "Personal pages"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:43
+msgid "On, every member has a page of their own at the address below. Off, those pages stop existing: the addresses no longer resolve, the archive is gone, and the REST route stops answering — which also puts editing back on the classic screen. Everything else stays: the admin screens, the boxes, and the department and specialization archives, which keep listing members either way. This decides only whether the pages exist. Whether a name is printed as a link to one is a second, per-member decision, taken by a box on the editing screen that starts unticked — so with this on and no box ticked, every member has a public, indexable page that nothing on the site links to."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:49
+msgid "Member slug"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:50
+msgid "The address of one member: /team-members/jane-doe/. Lower case letters, numbers, hyphens and underscores; a slash is allowed for a nested path."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:54
+msgid "Archive slug"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:55
+msgid "The page listing everyone: /team-members/. May be the same string as the member slug — WordPress then lists at /team-members/ and opens one member at /team-members/jane-doe/."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:59
+msgid "Department slug"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:60
+msgid "The address of one department archive: /team-department/litigation/."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:64
+msgid "Specialization slug"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:65
+msgid "The address of one specialization archive: /specialization/family-law/."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:69
+msgid "Singular name"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:70
+msgid "What one of them is called: Team member, Attorney, Doctor."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:75
+msgid "Plural name"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:76
+msgid "What several are called. This is the admin menu label."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:81
+msgid "Department singular name"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:82
+msgid "What one grouping is called: Department, Practice, Office."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:87
+msgid "Department plural name"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:88
+msgid "What several groupings are called. This is the departments submenu label."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:93
+msgid "Archive title"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:94
+msgid "The heading over the list of everyone. Empty uses the plural name."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:99
+msgid "Archive subtitle"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:100
+msgid "One line under that heading. Empty prints nothing."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:105
+msgid "Per page"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:106
+msgid "How many members a listing shows before it paginates."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:111
+msgid "Order by drag position"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:112
+msgid "On, listings follow the order members are dragged into in the admin. Off, newest first."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:117
+msgid "Menu icon"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:118
+msgid "A dashicons class, such as dashicons-groups. The admin menu picks it up on the next page load."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:128
+msgid "Team settings"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:129
+msgid "Settings"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:138
+msgid "Addresses"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:139
+msgid "Naming"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:140
+msgid "Fields"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:141
+msgid "Archive"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:142
+msgid "Admin"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:206
+#: src/Settings/SettingsScreen.php:254
+msgid "Fields shown"
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:307
+msgid "A slug has to be lower case letters, numbers, hyphens, underscores or a slash, and at most 200 characters. The previous value was kept."
+msgstr ""
+
+#. translators: %s: the label of the setting already using that address, e.g. "Department slug".
+#: src/Settings/SettingsScreen.php:321
+#, php-format
+msgid "That address is already in use by \"%s\". Member pages and a term archive cannot share one: whichever is registered first claims it, and everything behind the other 404s. The previous value was kept."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:374
+msgid "Changing any of these changes public URLs. Addresses already indexed or linked from elsewhere will 404 until you redirect them."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:381
+msgid "Which groups of fields a member is edited with. Unticking one hides its inputs and nothing else: whatever is already stored stays stored, keeps appearing on the site, and comes back on the screen the moment the group is ticked again."
+msgstr ""
+
+#: src/Settings/SettingsScreen.php:388
+msgid "Left empty, these use the wording the plugin ships in the language the site runs in. Filled in, they rename the content type and its departments: the admin menus, the labels and buttons WordPress draws around them, and the heading over the archive. The boxes this plugin adds to the editing screen, and the wording inside the templates it ships, keep the language of the site."
+msgstr ""
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:87
+#, php-format
+msgid "Update %s"
+msgstr ""
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:92
+#, php-format
+msgid "New %s name"
+msgstr ""
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:97
+#, php-format
+msgid "Parent %s"
+msgstr ""
+
+#. translators: %s: singular name of the department entity, e.g. "Department".
+#: src/Taxonomy.php:102
+#, php-format
+msgid "Parent %s:"
+msgstr ""
+
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/Taxonomy.php:117
+#, php-format
+msgid "No %s"
+msgstr ""
+
+#. translators: %s: plural name of the department entity, e.g. "Departments".
+#: src/Taxonomy.php:122
+#, php-format
+msgid "&larr; Go to %s"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:61
+msgid "Specialization"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:63
+msgid "All specializations"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:64
+msgid "Add new specialization"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:65
+msgid "Edit specialization"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:66
+msgid "View specialization"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:67
+msgid "Update specialization"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:68
+msgid "New specialization name"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:69
+msgid "Search specializations"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:70
+msgid "Most used specializations"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:71
+msgid "Separate specializations with commas"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:72
+msgid "Add or remove specializations"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:73
+msgid "Choose from the most used specializations"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:74
+msgid "No specializations found"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:75
+msgid "No specializations"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:76
+msgid "Specializations list"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:77
+msgid "Specializations list navigation"
+msgstr ""
+
+#: src/Taxonomy/Specialization.php:78
+msgid "&larr; Go to specializations"
+msgstr ""
+
+#: templates/archive-member.php:47
+#: templates/taxonomy-department.php:45
+msgid "Previous"
+msgstr ""
+
+#: templates/archive-member.php:48
+#: templates/taxonomy-department.php:46
+msgid "Next"
+msgstr ""
+
+#: templates/archive-member.php:55
+msgid "No team members yet."
+msgstr ""
+
+#. translators: %s: number of team members in a department.
+#: templates/parts/department-card.php:49
+#, php-format
+msgid "%s member"
+msgid_plural "%s members"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/single-member.php:112
+msgid "Download"
+msgstr ""
+
+#: templates/taxonomy-department.php:53
+msgid "No members in this department yet."
+msgstr ""
+
+#: blocks/team/editor.js:85
+msgid "All departments"
+msgstr ""
+
+#: blocks/team/editor.js:116
+msgid "Show"
+msgstr ""
+
+#: blocks/team/editor.js:119
+msgid "Team members"
+msgstr ""
+
+#: blocks/team/editor.js:147
+msgid "How many"
+msgstr ""
+
+#: blocks/team/editor.js:148
+msgid "Zero shows all of them."
+msgstr ""
+
+#: blocks/team/editor.js:158
+msgid "Columns"
+msgstr ""
+
+#: blocks/team/editor.js:171
+msgid "List"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block title"
+msgid "Team"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block description"
+msgid "A grid of team members, or of the departments they are filed under. Rendered when the page is served, so it always shows who is published now."
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "team"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "people"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "staff"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "members"
+msgstr ""
