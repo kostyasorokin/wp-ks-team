@@ -3,7 +3,7 @@
  * Plugin Name: KS Team
  * Plugin URI:  https://github.com/kostyasorokin/wp-ks-team
  * Description: The people behind the site as a content type. Registers the team member post type and a hierarchical department to file members under, and adds what a member card needs — a job title, a short bio, contacts and profile links, plus drag ordering, a list shortcode and block, and Person JSON-LD.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Konstantin Sorokin
  * Author URI:  https://konstantinsorokin.com
  * License:     GPL-3.0-or-later
@@ -22,7 +22,7 @@ declare( strict_types=1 );
 
 defined( 'ABSPATH' ) || exit;
 
-const KS_TEAM_VERSION = '1.0.0';
+const KS_TEAM_VERSION = '1.0.1';
 
 
 define( 'KS_TEAM_FILE', __FILE__ );

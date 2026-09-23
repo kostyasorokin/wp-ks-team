@@ -1,11 +1,9 @@
 /*
  * Layout for the plugin's own templates and its list shortcode.
  *
- * Deliberately thin: it lays cards out and keeps a photograph from breaking the
- * grid, and leaves every typographic and colour decision to the theme. Colours
- * here are currentColor and neutral greys only, so the cards inherit whatever
- * palette they are dropped into. A theme that wants its own look overrides the
- * templates; a theme that wants only different spacing overrides these classes.
+ * Listing cards inherit the theme's palette. The fallback profile template has
+ * its own responsive layout, portrait sizing and a restrained gold accent so a
+ * theme without a single-team.php still presents a complete member page.
  */
 
 .ks-team-grid {
@@ -101,23 +99,6 @@
     margin: 2rem 0;
 }
 
-.ks-team-member__photo {
-    margin: 0 0 1.5rem;
-}
-
-.ks-team-member__photo img {
-    max-width: 100%;
-    height: auto;
-}
-
-.ks-team-member__lead {
-    margin: 0.5rem 0 0;
-}
-
-.ks-team-member__bio {
-    margin: 0.5rem 0 1.5rem;
-}
-
 /*
  * A row of profile marks. Sized here and coloured by inheritance: the drawings
  * carry currentColor, so a link in a dark footer comes out light unaided.
@@ -196,33 +177,262 @@
     margin: 0;
 }
 
-.ks-team-member__specializations {
+/* A complete profile layout even when a member has only a photo and job title. */
+.ks-team-member {
+    color: #242424;
+    padding: clamp(2.5rem, 5vw, 5rem) 0;
+}
+
+.ks-team-member__container {
+    margin-inline: auto;
+    max-width: 1200px;
+    padding-inline: 1rem;
+}
+
+.ks-team-member__breadcrumb {
+    align-items: center;
+    color: #7d7d7d;
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-    margin: 1.5rem 0;
-    padding: 0;
-    list-style: none;
+    font-size: .875rem;
+    gap: .75rem;
+    margin: 0 0 clamp(2rem, 4vw, 3.5rem);
 }
 
-.ks-team-member__specialization {
+.ks-team-member__breadcrumb a,
+.ks-team-member__return a {
+    color: #9b8058;
+    text-decoration: none;
+}
+
+.ks-team-member__breadcrumb a:hover,
+.ks-team-member__breadcrumb a:focus-visible,
+.ks-team-member__return a:hover,
+.ks-team-member__return a:focus-visible {
+    color: #6f5839;
+    text-decoration: underline;
+}
+
+.ks-team-member__hero {
+    align-items: center;
+    display: grid;
+    gap: clamp(2rem, 5vw, 5.5rem);
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+}
+
+.ks-team-member__hero--no-photo {
+    grid-template-columns: minmax(0, 760px);
+}
+
+.ks-team-member__photo {
+    aspect-ratio: 1;
+    background: #e5e5e5;
     margin: 0;
+    max-width: 520px;
+    overflow: hidden;
 }
 
-.ks-team-member__file {
-    margin: 1.5rem 0;
+.ks-team-member__image {
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    width: 100%;
+}
+
+.ks-team-member__header {
+    border-left: 3px solid #b1976b;
+    min-width: 0;
+    padding: 1rem 0 1rem clamp(1.5rem, 3vw, 3rem);
+}
+
+.ks-team-member .ks-team-member__name {
+    color: inherit;
+    font-size: clamp(2.4rem, 4.5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.08;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+.ks-team-member__lead {
+    color: #575757;
+    font-size: clamp(1.125rem, 2vw, 1.375rem);
+    line-height: 1.4;
+    margin: 1.25rem 0 0;
+}
+
+.ks-team-member__bio {
+    color: #575757;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    margin: 1.75rem 0 0;
+    max-width: 56ch;
 }
 
 .ks-team-member__contacts {
-    margin: 1.5rem 0;
+    border-top: 1px solid #e5e5e5;
+    display: grid;
+    gap: 1rem 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    margin-top: 2rem;
+    padding-top: 1.5rem;
 }
 
 .ks-team-member__contact {
-    display: flex;
-    gap: 0.5rem;
-    margin: 0 0 0.25rem;
+    margin: 0;
+    min-width: 0;
 }
 
-.ks-team-member__footer {
-    margin: 1.5rem 0 0;
+.ks-team-member__contact-label {
+    color: #7d7d7d;
+    display: block;
+    font-size: .8125rem;
+    margin-bottom: .3rem;
+}
+
+.ks-team-member__contact-value {
+    color: inherit;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.ks-team-member__contact-value:hover,
+.ks-team-member__contact-value:focus-visible {
+    color: #9b8058;
+    text-decoration: underline;
+}
+
+.ks-team-member .ks-team-member__social {
+    margin: 1.75rem 0 0;
+}
+
+.ks-team-member__social .ks-team-social__link {
+    align-items: center;
+    border: 1px solid #d9d9d9;
+    border-radius: 50%;
+    color: #9b8058;
+    height: 44px;
+    justify-content: center;
+    width: 44px;
+}
+
+.ks-team-member__social .ks-team-social__link:hover,
+.ks-team-member__social .ks-team-social__link:focus-visible {
+    border-color: #9b8058;
+    color: #6f5839;
+}
+
+.ks-team-member__content {
+    border-top: 1px solid #e5e5e5;
+    color: #575757;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    margin-top: clamp(3rem, 6vw, 5rem);
+    max-width: 850px;
+    padding-top: clamp(2rem, 4vw, 3rem);
+}
+
+.ks-team-member__content > :last-child {
+    margin-bottom: 0;
+}
+
+.ks-team-member__facts {
+    border-top: 1px solid #e5e5e5;
+    display: grid;
+    gap: 2rem 3rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    margin-top: clamp(3rem, 6vw, 5rem);
+    padding-top: 2rem;
+}
+
+.ks-team-member__fact-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0 0 1rem;
+}
+
+.ks-team-member .ks-team-details,
+.ks-team-member__file,
+.ks-team-member__departments {
+    margin: 0;
+}
+
+.ks-team-member .ks-team-details__row {
+    display: block;
+    margin: 0 0 .75rem;
+}
+
+.ks-team-member .ks-team-details__label {
+    color: #7d7d7d;
+}
+
+.ks-team-member .ks-team-details__value {
+    line-height: 1.5;
+}
+
+.ks-team-member__specializations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ks-team-member__specialization {
+    border: 1px solid #e5e5e5;
+    margin: 0;
+    padding: .4rem .7rem;
+}
+
+.ks-team-member__fact a {
+    color: #9b8058;
+}
+
+.ks-team-member__return {
+    border-top: 1px solid #e5e5e5;
+    margin: clamp(3rem, 6vw, 5rem) 0 0;
+    padding-top: 1.5rem;
+}
+
+.ks-team-member__return a {
+    align-items: center;
+    display: inline-flex;
+    gap: .5rem;
+    font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+    .ks-team-member__hero {
+        gap: 2rem;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .ks-team-member__photo {
+        max-width: 520px;
+    }
+}
+
+[data-bs-theme="dark"] .ks-team-member {
+    color: #eee;
+}
+
+[data-bs-theme="dark"] .ks-team-member__lead,
+[data-bs-theme="dark"] .ks-team-member__bio,
+[data-bs-theme="dark"] .ks-team-member__content {
+    color: #b8b8b8;
+}
+
+[data-bs-theme="dark"] .ks-team-member__contacts,
+[data-bs-theme="dark"] .ks-team-member__content,
+[data-bs-theme="dark"] .ks-team-member__facts,
+[data-bs-theme="dark"] .ks-team-member__return {
+    border-color: #ffffff26;
+}
+
+[data-bs-theme="dark"] .ks-team-member__social .ks-team-social__link,
+[data-bs-theme="dark"] .ks-team-member__specialization {
+    border-color: #ffffff40;
 }

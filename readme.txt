@@ -4,7 +4,7 @@ Tags: team, staff, custom post type, taxonomy, schema
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.5
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -259,6 +259,9 @@ department writes term meta, because terms have no such column. That is also why
 KS_TEAM_META_ORDER is a term meta key and there is no post-side twin.
 
 == Changelog ==
+
+= 1.0.1 =
+* Add a responsive team member profile with portrait, role, biography, contacts and optional details.
 
 = 1.0.0 =
 * First release.

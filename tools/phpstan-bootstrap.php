@@ -19,6 +19,6 @@ declare(strict_types=1);
 define( 'KS_TEAM_FILE', __FILE__ );
 define( 'KS_TEAM_PATH', dirname( __DIR__ ) . '/' );
 define( 'KS_TEAM_URL', 'https://example.com/wp-content/plugins/ks-team/' );
-define( 'KS_TEAM_VERSION', '1.0.0' );
+define( 'KS_TEAM_VERSION', '1.0.1' );
 define( 'KS_TEAM_POST_TYPE', 'team' );
 define( 'KS_TEAM_TAXONOMY', 'team_department' );

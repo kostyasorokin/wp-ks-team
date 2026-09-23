@@ -615,8 +615,9 @@ it in the template.
 
 ## Templates
 
-Plain defaults ship for three pages, so a fresh site renders as a team rather than
-a blog roll:
+Defaults ship for three pages, so a fresh site renders as a team rather than
+a blog roll. The member page places the portrait beside the name and role,
+then shows biography, contacts and other fields only when populated:
 
 | Page | Plugin ships | A theme wins with |
 |---|---|---|

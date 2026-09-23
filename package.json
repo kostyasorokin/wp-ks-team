@@ -2,7 +2,7 @@
   "name": "ks-team",
   "textdomain": "ks-team",
   "description": "The people behind the site as a content type: the team member post type, a hierarchical department, drag ordering, contacts and profile links, and a list shortcode and block.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [
     "wordpress",
     "team",
